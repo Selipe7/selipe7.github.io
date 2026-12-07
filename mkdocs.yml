@@ -80,6 +80,17 @@ nav:
       - Overview: ics-ot/index.md
   - Homelab:
       - Overview: homelab/index.md
+      - Project Nexus:
+          - Overview: homelab/nexus/index.md
+          - Proxmox and Docker Foundation: homelab/nexus/foundation.md
+          - Nexus Command Center: homelab/nexus/command-center.md
+          - Monitoring and Observability: homelab/nexus/observability.md
+          - Container Management: homelab/nexus/container-management.md
+          - Internal DNS, HTTPS and PKI: homelab/nexus/dns-https-pki.md
+          - Tailscale and Split DNS: homelab/nexus/remote-access.md
+          - SSH and Workstation Administration: homelab/nexus/ssh-administration.md
+          - Troubleshooting Case Studies: homelab/nexus/troubleshooting.md
+          - Backup Infrastructure Assessment: homelab/nexus/backup-assessment.md
       - Proxmox VE and pfSense Security Hardening: homelab/proxmox-pfsense-security-hardening.md
       - "Lab 01: pfSense Firewall Investigation": homelab/lab01-pfsense-firewall.md
       - Epson Scan-to-Email with Gmail: homelab/epson-scan-to-email-gmail.md
